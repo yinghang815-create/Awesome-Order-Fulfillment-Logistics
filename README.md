@@ -31,6 +31,8 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 - [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
 - [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
 - [💻 Open-Source GitHub Projects](#-open-source-github-projects)
+
+- **[yinghang815-create/incodesk-mcp](https://github.com/yinghang815-create/incodesk-mcp)** - Open-source MCP server and local-first desktop workbench ([incodesk.com](https://incodesk.com/)) for deterministic Incoterms 2020 landed-cost splits, US MPF/HMF calculations, and container LFD demurrage tracking.
 - [🛠️ Frameworks for Custom Fulfillment Stacks](#️-frameworks-for-custom-fulfillment-stacks)
 - [🤝 How to Contribute](#-how-to-contribute)
 - [📈 Star History](#star-history)
